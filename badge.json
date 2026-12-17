@@ -6,7 +6,7 @@
   "labelColor": "#555",
   "cacheSeconds": 300,
   "status": "degraded",
-  "observedAt": "2026-12-17T14:23:47.727Z",
-  "validUntil": "2026-12-17T16:23:47.727Z",
-  "sourceReference": "https://github.com/macel94/belacca-status/actions/runs/50074932877"
+  "observedAt": "2026-12-17T19:43:37.304Z",
+  "validUntil": "2026-12-17T21:43:37.304Z",
+  "sourceReference": "https://github.com/macel94/belacca-status/actions/runs/50141459507"
 }
