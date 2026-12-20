@@ -5,14 +5,14 @@
   "publication_state": "published",
   "status": "incident",
   "summary": "Cloud Native Pong has a confirmed external incident.",
-  "observation_id": "50668650920",
-  "observed_at": "2026-12-20T19:18:59.332Z",
-  "updated_at": "2026-12-20T19:18:59.332Z",
-  "evidence_timestamp": "2026-12-20T19:18:59.332Z",
-  "valid_until": "2026-12-20T21:18:59.332Z",
+  "observation_id": "50695012525",
+  "observed_at": "2026-12-20T23:30:40.692Z",
+  "updated_at": "2026-12-20T23:30:40.692Z",
+  "evidence_timestamp": "2026-12-20T23:30:40.692Z",
+  "valid_until": "2026-12-21T01:30:40.692Z",
   "publisher": {
     "name": "Belacca hourly status monitor",
-    "source_reference": "https://github.com/macel94/belacca-status/actions/runs/50668650920"
+    "source_reference": "https://github.com/macel94/belacca-status/actions/runs/50695012525"
   },
   "monitoring_policy": {
     "id": "belacca-status-hourly-v1",
@@ -26,12 +26,12 @@
   },
   "uptime": {
     "state": "reported",
-    "value": 33.333,
+    "value": 40,
     "window": "available history / 24h",
-    "observations": 6,
+    "observations": 5,
     "good_observations": 2,
-    "bad_observations": 4,
-    "source_reference": "https://github.com/macel94/belacca-status/actions/runs/50668650920"
+    "bad_observations": 3,
+    "source_reference": "https://github.com/macel94/belacca-status/actions/runs/50695012525"
   },
   "components": [
     {
@@ -40,10 +40,10 @@
       "critical": true,
       "status": "operational",
       "summary": "All configured external checks passed.",
-      "evidence_timestamp": "2026-12-20T19:18:59.332Z",
-      "duration_ms": 1330,
+      "evidence_timestamp": "2026-12-20T23:30:40.692Z",
+      "duration_ms": 1250,
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/50668650920",
+        "https://github.com/macel94/belacca-status/actions/runs/50695012525",
         "https://github.com/macel94/belacca-status/tree/main/history#portfolio-health",
         "https://github.com/macel94/belacca-status/tree/main/history#portfolio-homepage"
       ]
@@ -54,10 +54,10 @@
       "critical": true,
       "status": "incident",
       "summary": "1 critical external check failed.",
-      "evidence_timestamp": "2026-12-20T19:18:59.332Z",
-      "duration_ms": 120000,
+      "evidence_timestamp": "2026-12-20T23:30:40.692Z",
+      "duration_ms": 102092,
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/50668650920",
+        "https://github.com/macel94/belacca-status/actions/runs/50695012525",
         "https://github.com/macel94/belacca-status/tree/main/history#pong-health",
         "https://github.com/macel94/cloudnativepong/commit/c34ea0315181f2a872776cd2c3e0cc19a4804093",
         "https://github.com/macel94/belacca-status/tree/main/history#pong-homepage",
@@ -70,10 +70,10 @@
       "critical": false,
       "status": "degraded",
       "summary": "An external check is not currently healthy; confirmation is pending.",
-      "evidence_timestamp": "2026-12-20T19:18:59.332Z",
-      "duration_ms": 7476,
+      "evidence_timestamp": "2026-12-20T23:30:40.692Z",
+      "duration_ms": 7782,
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/50668650920",
+        "https://github.com/macel94/belacca-status/actions/runs/50695012525",
         "https://github.com/macel94/belacca-status/tree/main/history#analytics-status",
         "https://github.com/macel94/belacca-status/tree/main/history#analytics-count"
       ]
@@ -84,10 +84,10 @@
       "critical": false,
       "status": "unknown",
       "summary": "Authenticated operator checks are not configured.",
-      "evidence_timestamp": "2026-12-20T19:18:59.332Z",
+      "evidence_timestamp": "2026-12-20T23:30:40.692Z",
       "duration_ms": 0,
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/50668650920",
+        "https://github.com/macel94/belacca-status/actions/runs/50695012525",
         "https://github.com/macel94/belacca-status/tree/main/history#dashboard-authenticated",
         "https://github.com/macel94/belacca-status/tree/main/history#flux-authenticated"
       ]
@@ -99,16 +99,16 @@
       "status": "investigating",
       "summary": "Cloud Native Pong has failed the configured external checks.",
       "started_at": "2026-12-20T19:18:59.332Z",
-      "updated_at": "2026-12-20T19:18:59.332Z",
+      "updated_at": "2026-12-20T23:30:40.692Z",
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/50668650920",
+        "https://github.com/macel94/belacca-status/actions/runs/50695012525",
         "https://github.com/macel94/belacca-status/tree/main/history#pong",
         "https://github.com/macel94/cloudnativepong/commit/c34ea0315181f2a872776cd2c3e0cc19a4804093"
       ]
     }
   ],
   "source_references": [
-    "https://github.com/macel94/belacca-status/actions/runs/50668650920",
+    "https://github.com/macel94/belacca-status/actions/runs/50695012525",
     "https://github.com/macel94/belacca-status/tree/main/history#platform"
   ],
   "notes": [
