@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "label": "public status",
-  "message": "degraded",
-  "color": "orange",
+  "message": "incident",
+  "color": "red",
   "labelColor": "#555",
   "cacheSeconds": 300,
-  "status": "degraded",
-  "observedAt": "2026-12-20T14:30:32.225Z",
-  "validUntil": "2026-12-20T16:30:32.225Z",
-  "sourceReference": "https://github.com/macel94/belacca-status/actions/runs/50637702647"
+  "status": "incident",
+  "observedAt": "2026-12-20T19:18:59.332Z",
+  "validUntil": "2026-12-20T21:18:59.332Z",
+  "sourceReference": "https://github.com/macel94/belacca-status/actions/runs/50668650920"
 }
