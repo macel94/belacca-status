@@ -3,7 +3,7 @@
   "schema_version": "belacca.slo-evidence.v1",
   "sanitized": true,
   "publication_state": "published",
-  "generated_at": "2027-01-01T08:00:00.000Z",
+  "generated_at": "2027-01-01T16:00:00.000Z",
   "policy": {
     "id": "belacca-slo-99-v1",
     "approved_by": "Francesco Belacca",
@@ -25,12 +25,12 @@
     "description": "Initial internal availability objective for each supported public application; no SLA or service credit is attached."
   },
   "evaluation": {
-    "window_start": "2026-12-02T09:00:00.000Z",
-    "window_end": "2027-01-01T08:00:00.000Z",
+    "window_start": "2026-12-02T17:00:00.000Z",
+    "window_end": "2027-01-01T16:00:00.000Z",
     "expected_slots": 720,
     "cadence": "1h",
     "source_history_schema": "belacca.observation.v1",
-    "valid_records": 948,
+    "valid_records": 949,
     "invalid_records": 0
   },
   "services": [
@@ -46,31 +46,31 @@
       "cadence": "1h",
       "indicator": "Successful external portfolio health and homepage observation",
       "evaluation_window": {
-        "start": "2026-12-02T09:00:00.000Z",
-        "end": "2027-01-01T08:00:00.000Z",
+        "start": "2026-12-02T17:00:00.000Z",
+        "end": "2027-01-01T16:00:00.000Z",
         "expected_slots": 720
       },
       "counts": {
         "expected_slots": 720,
-        "observed_slots": 88,
-        "good_slots": 88,
+        "observed_slots": 89,
+        "good_slots": 89,
         "bad_slots": 0,
-        "unknown_slots": 632,
+        "unknown_slots": 631,
         "duplicate_slots": 0,
         "invalid_records": 0
       },
-      "coverage_percent": 12.222222,
+      "coverage_percent": 12.361111,
       "sli_percent": 100,
       "error_budget": {
-        "allowed_bad_slots": 0.88,
+        "allowed_bad_slots": 0.89,
         "consumed_bad_slots": 0,
         "consumed_percent": 0,
-        "remaining_bad_slots": 0.88,
+        "remaining_bad_slots": 0.89,
         "remaining_percent": 100
       },
-      "latest_evidence_timestamp": "2027-01-01T08:13:50.125Z",
+      "latest_evidence_timestamp": "2027-01-01T16:41:33.572Z",
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/53111585929",
+        "https://github.com/macel94/belacca-status/actions/runs/53167582792",
         "https://github.com/macel94/belacca-status/tree/main/history#portfolio"
       ]
     },
@@ -86,31 +86,31 @@
       "cadence": "1h",
       "indicator": "Successful external Pong health, homepage, and two-player journey observation",
       "evaluation_window": {
-        "start": "2026-12-02T09:00:00.000Z",
-        "end": "2027-01-01T08:00:00.000Z",
+        "start": "2026-12-02T17:00:00.000Z",
+        "end": "2027-01-01T16:00:00.000Z",
         "expected_slots": 720
       },
       "counts": {
         "expected_slots": 720,
-        "observed_slots": 69,
-        "good_slots": 69,
+        "observed_slots": 70,
+        "good_slots": 70,
         "bad_slots": 0,
-        "unknown_slots": 651,
+        "unknown_slots": 650,
         "duplicate_slots": 0,
         "invalid_records": 0
       },
-      "coverage_percent": 9.583333,
+      "coverage_percent": 9.722222,
       "sli_percent": 100,
       "error_budget": {
-        "allowed_bad_slots": 0.69,
+        "allowed_bad_slots": 0.7,
         "consumed_bad_slots": 0,
         "consumed_percent": 0,
-        "remaining_bad_slots": 0.69,
+        "remaining_bad_slots": 0.7,
         "remaining_percent": 100
       },
-      "latest_evidence_timestamp": "2027-01-01T08:13:50.125Z",
+      "latest_evidence_timestamp": "2027-01-01T16:41:33.572Z",
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/53111585929",
+        "https://github.com/macel94/belacca-status/actions/runs/53167582792",
         "https://github.com/macel94/belacca-status/tree/main/history#pong"
       ]
     },
@@ -126,37 +126,37 @@
       "cadence": "1h",
       "indicator": "Successful external HTTPS GET /status and same-origin /count requests",
       "evaluation_window": {
-        "start": "2026-12-02T09:00:00.000Z",
-        "end": "2027-01-01T08:00:00.000Z",
+        "start": "2026-12-02T17:00:00.000Z",
+        "end": "2027-01-01T16:00:00.000Z",
         "expected_slots": 720
       },
       "counts": {
         "expected_slots": 720,
-        "observed_slots": 88,
-        "good_slots": 13,
+        "observed_slots": 89,
+        "good_slots": 14,
         "bad_slots": 75,
-        "unknown_slots": 632,
+        "unknown_slots": 631,
         "duplicate_slots": 0,
         "invalid_records": 0
       },
-      "coverage_percent": 12.222222,
-      "sli_percent": 14.772727,
+      "coverage_percent": 12.361111,
+      "sli_percent": 15.730337,
       "error_budget": {
-        "allowed_bad_slots": 0.88,
+        "allowed_bad_slots": 0.89,
         "consumed_bad_slots": 75,
-        "consumed_percent": 8522.727273,
+        "consumed_percent": 8426.966292,
         "remaining_bad_slots": 0,
         "remaining_percent": 0
       },
-      "latest_evidence_timestamp": "2027-01-01T08:13:50.125Z",
+      "latest_evidence_timestamp": "2027-01-01T16:41:33.572Z",
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/53111585929",
+        "https://github.com/macel94/belacca-status/actions/runs/53167582792",
         "https://github.com/macel94/belacca-status/tree/main/history#analytics"
       ]
     }
   ],
   "source_references": [
-    "https://github.com/macel94/belacca-status/actions/runs/53111585929",
+    "https://github.com/macel94/belacca-status/actions/runs/53167582792",
     "https://github.com/macel94/belacca-status/tree/main/history#platform"
   ],
   "notes": [

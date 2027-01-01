@@ -5,14 +5,14 @@
   "publication_state": "published",
   "status": "operational",
   "summary": "All critical public checks are passing.",
-  "observation_id": "53111585929",
-  "observed_at": "2027-01-01T08:13:50.125Z",
-  "updated_at": "2027-01-01T08:13:50.125Z",
-  "evidence_timestamp": "2027-01-01T08:13:50.125Z",
-  "valid_until": "2027-01-01T10:13:50.125Z",
+  "observation_id": "53167582792",
+  "observed_at": "2027-01-01T16:41:33.572Z",
+  "updated_at": "2027-01-01T16:41:33.572Z",
+  "evidence_timestamp": "2027-01-01T16:41:33.572Z",
+  "valid_until": "2027-01-01T18:41:33.572Z",
   "publisher": {
     "name": "Belacca hourly status monitor",
-    "source_reference": "https://github.com/macel94/belacca-status/actions/runs/53111585929"
+    "source_reference": "https://github.com/macel94/belacca-status/actions/runs/53167582792"
   },
   "monitoring_policy": {
     "id": "belacca-status-hourly-v1",
@@ -31,7 +31,7 @@
     "observations": 4,
     "good_observations": 4,
     "bad_observations": 0,
-    "source_reference": "https://github.com/macel94/belacca-status/actions/runs/53111585929"
+    "source_reference": "https://github.com/macel94/belacca-status/actions/runs/53167582792"
   },
   "components": [
     {
@@ -40,10 +40,10 @@
       "critical": true,
       "status": "operational",
       "summary": "All configured external checks passed.",
-      "evidence_timestamp": "2027-01-01T08:13:50.125Z",
-      "duration_ms": 648,
+      "evidence_timestamp": "2027-01-01T16:41:33.572Z",
+      "duration_ms": 603,
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/53111585929",
+        "https://github.com/macel94/belacca-status/actions/runs/53167582792",
         "https://github.com/macel94/belacca-status/tree/main/history#portfolio-health",
         "https://github.com/macel94/belacca-status/tree/main/history#portfolio-homepage"
       ]
@@ -54,10 +54,10 @@
       "critical": true,
       "status": "operational",
       "summary": "All configured external checks passed.",
-      "evidence_timestamp": "2027-01-01T08:13:50.125Z",
-      "duration_ms": 36684,
+      "evidence_timestamp": "2027-01-01T16:41:33.572Z",
+      "duration_ms": 36791,
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/53111585929",
+        "https://github.com/macel94/belacca-status/actions/runs/53167582792",
         "https://github.com/macel94/belacca-status/tree/main/history#pong-health",
         "https://github.com/macel94/cloudnativepong/commit/c34ea0315181f2a872776cd2c3e0cc19a4804093",
         "https://github.com/macel94/belacca-status/tree/main/history#pong-homepage",
@@ -70,10 +70,10 @@
       "critical": false,
       "status": "operational",
       "summary": "All configured external checks passed.",
-      "evidence_timestamp": "2027-01-01T08:13:50.125Z",
-      "duration_ms": 633,
+      "evidence_timestamp": "2027-01-01T16:41:33.572Z",
+      "duration_ms": 619,
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/53111585929",
+        "https://github.com/macel94/belacca-status/actions/runs/53167582792",
         "https://github.com/macel94/belacca-status/tree/main/history#analytics-status",
         "https://github.com/macel94/belacca-status/tree/main/history#analytics-count"
       ]
@@ -84,10 +84,10 @@
       "critical": false,
       "status": "unknown",
       "summary": "Authenticated operator checks are not configured.",
-      "evidence_timestamp": "2027-01-01T08:13:50.125Z",
+      "evidence_timestamp": "2027-01-01T16:41:33.572Z",
       "duration_ms": 0,
       "source_references": [
-        "https://github.com/macel94/belacca-status/actions/runs/53111585929",
+        "https://github.com/macel94/belacca-status/actions/runs/53167582792",
         "https://github.com/macel94/belacca-status/tree/main/history#dashboard-authenticated",
         "https://github.com/macel94/belacca-status/tree/main/history#flux-authenticated"
       ]
@@ -95,7 +95,7 @@
   ],
   "incidents": [],
   "source_references": [
-    "https://github.com/macel94/belacca-status/actions/runs/53111585929",
+    "https://github.com/macel94/belacca-status/actions/runs/53167582792",
     "https://github.com/macel94/belacca-status/tree/main/history#platform"
   ],
   "notes": [
